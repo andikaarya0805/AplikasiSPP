@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/index.jsp</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/kelas.jsp</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/login.jsp</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/siswa.jsp</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/controller/KelasController.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/controller/LoginController.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/controller/SiswaController.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/controller/SppController.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/model/Admin.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/model/Kelas.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/model/Koneksi.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/model/Pembayaran.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/model/Siswa.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/src/java/com/spp/view/MainForm.java</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/reports/BuktiPembayaran.jrxml</file>
+            <file>file:/D:/dika/tugas/pemrograman2/AplikasiSPP/web/reports/flower1.png</file>
+        </group>
+    </open-files>
+</project-private>
